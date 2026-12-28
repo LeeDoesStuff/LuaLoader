@@ -12,7 +12,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/LeeDoesStuff/LuaLoade
 - **Get Key** copies the key link; finish the checkpoints, paste the key, press **Submit**.
 - A valid key is saved to your executor's workspace (`cruelhub_key.txt`), so you're only asked again when it expires.
 
-Supported games: Build A Battle Bot, Warfare, Hit The Thrift, Command An Army, Fix It Up!, Sneaker Resell Simulator, Needle in a Haystack, JJBI, Mog or Die, Pixel Conquest, Death Ball, Junk Crushers 2, Ball VS Ball, Trade Up, Car Zone, Tha Bronx 3, Flip for Profit, Thrift Off! and Roburbia.
+Supported games: Build A Battle Bot, Warfare, Hit The Thrift, Command An Army, Fix It Up!, Sneaker Resell Simulator, Needle in a Haystack, JJBI, Mog or Die, Pixel Conquest, Death Ball, Junk Crushers 2, Ball VS Ball, Trade Up, Car Zone, Tha Bronx 3, Flip for Profit, Thrift Off!, Roburbia, Chop a Tree and Anime Pixel Legends.
 
 Any other game loads the universal script (ESP, fullbright, walkspeed, jump).
 
